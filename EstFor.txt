@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EstFor | Clareador Dental Profissional</title>
+  <style>
+    body {
+      font-family: "Poppins", Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #fff;
+      color: #222;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #1a1a1a, #333);
+      color: #fff;
+      text-align: center;
+      padding: 80px 20px;
+    }
+    header h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.2em;
+      margin-bottom: 30px;
+    }
+    .btn {
+      background: #00bfa5;
+      color: #fff;
+      padding: 15px 30px;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #008c7a;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      color: #00bfa5;
+      margin-bottom: 15px;
+    }
+    .benefits {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+    .benefit {
+      background: #f9f9f9;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    footer {
+      background: #111;
+      color: #ccc;
+      text-align: center;
+      padding: 30px 10px;
+      font-size: 0.9em;
+    }
+    footer a {
+      color: #00bfa5;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>EstFor Whitening Toothpaste</h1>
+    <p>Sorriso branco, saudável e confiante em poucos dias.</p>
+    <a href="https://wa.me/258849080165" target="_blank" class="btn">Pedir Agora pelo WhatsApp</a>
+  </header>
+
+  <section>
+    <h2>O Clareador Dental Profissional que Cuida de Si</h2>
+    <p>
+      O <strong>EstFor Whitening Toothpaste</strong> foi desenvolvido com <b>Niacinamida e extratos naturais</b> 
+      para clarear, fortalecer e proteger o esmalte dos dentes. 
+      Fórmula segura, eficaz e suave — ideal para uso diário.
+    </p>
+  </section>
+
+  <section>
+    <h2>Benefícios</h2>
+    <div class="benefits">
+      <div class="benefit">🦷 Clareamento visível em até 5 dias</div>
+      <div class="benefit">🌿 Fórmula com Niacinamida e extratos naturais</div>
+      <div class="benefit">💧 Sem peróxido e sem dor</div>
+      <div class="benefit">🛡️ Protege o esmalte e previne manchas futuras</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Resultados Comprovados</h2>
+    <p>
+      A tecnologia EstFor cria uma camada protetora que reduz o amarelado e 
+      devolve o brilho natural do sorriso.  
+      Ideal para quem busca resultados profissionais sem procedimentos caros.
+    </p>
+  </section>
+
+  <section>
+    <h2>Depoimentos</h2>
+    <blockquote>“Notei diferença na primeira semana. Não senti sensibilidade e adorei o sabor!” — <i>Ana P.</i></blockquote>
+    <blockquote>“Os meus dentes ficaram mais claros sem irritação. Recomendo a todos.” — <i>João M.</i></blockquote>
+  </section>
+
+  <section>
+    <h2>Como Usar</h2>
+    <ol>
+      <li>Escove os dentes 2 vezes ao dia com EstFor.</li>
+      <li>Deixe agir por cerca de 2–3 minutos.</li>
+      <li>Enxágue e sorria com confiança!</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Garantia EstFor</h2>
+    <p>Compra 100% segura. Se não ficar satisfeito, devolvemos o seu dinheiro — sem complicações.</p>
+    <a href="https://wa.me/258849080165" target="_blank" class="btn">Falar com um Consultor</a>
+  </section>
+
+  <footer>
+    <p>© 2025 EstFor | Todos os direitos reservados.</p>
+    <p>Siga-nos no Instagram: <a href="https://instagram.com/EstForOfficial" target="_blank">@EstForOfficial</a></p>
+  </footer>
+
+</body>
+</html>
